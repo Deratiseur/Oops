@@ -2,7 +2,7 @@
 
 ![Language](https://img.shields.io/static/v1?label=language&message=english%20%7C%20french%20%7C%20schinese%20%7C%20&color=informational)
 ![Platform](https://img.shields.io/static/v1?label=platform&message=windows%20%7C%20macOS%20%7CLinux%20%7C%20&color=informational)
-![Supported games](https://img.shields.io/static/v1?label=supported%20games&message=BG2%20%7C%20BGT%20%7C%20BG2EE%20%7C%20EET%20%7C&color=dodgerblue)
+![Supported games](https://img.shields.io/static/v1?label=supported%20games&message=BG2%20%7C%20BGT%20%7C%20BG2EE%20%7C%20EET%20%7C%20BGT%20%7C%20IWDEE%20%&color=dodgerblue)
 ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/Deratiseur/Oops/total)
 
 **Autor** : **Deratiseur**
@@ -15,7 +15,7 @@
 
 ## Description :
 
-Vous trouverez Oops le magicien à côté de la Tour de Garde, près du dolmen.
+Vous trouverez Oops le magicien à côté de la Tour de Garde, près du dolmen (BG2(EE)) ou près du temps d'Ilmater à Kuldahar (IWDEE).
 
 Amenez un parchemin de sort à Oops, dites-lui que vous voulez que le sort inscrit sur le parchemin devienne une de vos capacités spéciales, et si vous avez ce qu'il faut, vous obtiendrez une nouvelle capacité spéciale.  
 Chaque conversion détruit le parchemin et coûte au personnage demandeur 1000 XP et 5000 po par niveau de sort.
@@ -44,7 +44,7 @@ Depuis la v5, le mod inclut aussi Blips, le familier de Oops, qui peut faire con
 
 ## Description in English
 
-You'll find Oops the magician next to Watcher's Keep, near the dolmen.
+You'll find Oops the magician next to Watcher's Keep, near the dolmen (BG2(EE) or near the Ilmater temple in Kuldahar (IWDEE).
 
 Bring a spell scroll to Oops and tell him you want the spell on the scroll to become one of your special abilities. If you have what it takes, you'll get a new special ability.  
 Each conversion destroys the scroll and costs the requesting character 1000 XP and 5000 gp per spell level.
