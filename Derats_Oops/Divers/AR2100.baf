@@ -1,0 +1,8 @@
+IF
+	Global("Pxop2100","GLOBAL",0)
+	AreaCheck("AR2100")
+THEN
+	RESPONSE #100
+		SetGlobal("Pxop2100","GLOBAL",1)
+		CreateCreature("Pxoops",[3044.866],SSW)
+END
